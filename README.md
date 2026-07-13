@@ -69,6 +69,8 @@ pytest -v
 functions and validation directly, `test_agent_service.py` drives the full agent loop
 against a fake OpenRouter/OpenAI-shaped client that returns pre-scripted `tool_calls`
 responses (same technique CI uses).
+<img width="1195" height="519" alt="image" src="https://github.com/user-attachments/assets/d3bee0de-d1d8-4f1a-8da0-76ca87e00fc7" />
+
 
 ## Sample input → output
 **Input** (`data/sample_inputs/sample_requests.json`, item 1):
@@ -91,9 +93,9 @@ responses (same technique CI uses).
 9 more sample requests are in `data/sample_inputs/sample_requests.json`.
 
 ## Screenshots
-- `screenshots/01_pytest_run.png` — full test suite passing (29/29)
-- `screenshots/02_api_running.png` — live FastAPI request/response (`/health` + `/run`)
-- `screenshots/03_sample_output.png` — a sample structured response
+- `screenshots/pytest.png` — full test suite passing (29/29)
+- `screenshots/api_running.png` — live FastAPI request/response (`/health` + `/run`)
+- `screenshots/sample_output.png` — a sample structured response
 
 ## Design notes
 - **Why `openrouter/free`**: it's OpenRouter's own router that auto-selects a free model
