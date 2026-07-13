@@ -1,0 +1,8 @@
+{
+  "input": "What is 128 * 7 + 40?",
+  "output": {
+    "tools_used": ["calculator"],
+    "calculation_result": 936,
+    "readable_summary": "936."
+  }
+}

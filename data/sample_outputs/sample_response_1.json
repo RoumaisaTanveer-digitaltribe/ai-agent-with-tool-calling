@@ -1,0 +1,18 @@
+{
+  "input": "Calculate 15% of a $45000 report cost, create a task for Ali to send the report tomorrow, and draft a follow-up email to the client about the report.",
+  "output": {
+    "tools_used": ["calculator", "create_task", "email_draft"],
+    "calculation_result": 6750.0,
+    "task": {
+      "owner": "Ali",
+      "task": "Send the report",
+      "deadline": "Tomorrow"
+    },
+    "email_draft": {
+      "recipient": "Client",
+      "subject": "Follow-up Regarding Report",
+      "body": "Hi Client,\n\nFollowing up regarding: Follow-up Regarding Report.\n\n- Report cost breakdown: 15% = $6750\n- Report will be sent tomorrow\n\nLet me know if you have any questions.\n\nBest regards"
+    },
+    "readable_summary": "Calculated 15% of the report cost, created a task for Ali, and drafted a follow-up email to the client."
+  }
+}
