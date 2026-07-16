@@ -148,7 +148,5 @@ responses (same technique CI uses).
 - Could add retry-with-correction: right now a validation error is reported back to the
   model once per turn but there's no explicit retry-count cap separate from `MAX_TOOL_TURNS`.
 
-## Demo video
-Not included in this bundle — record a 3–5 min screen capture showing: `.env` setup with
-your OpenRouter key, `uvicorn` startup, a `/run` request in Swagger UI or curl, and
-`pytest -v` passing.
+
+
